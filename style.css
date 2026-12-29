@@ -1033,18 +1033,32 @@ a {
 
 
 
-/* QURAN AI PROJECT */
+/* QURAN AI PROJECT PREVIEW */
 
 .project-four {
     background: linear-gradient(
         135deg,
-        #071a13,
-        #124b35,
-        #08734c
-    );
+        #071a13 0%,
+        #103d2b 55%,
+        #08734c 100%
+    ) !important;
+
     color: #ffffff;
     position: relative;
     overflow: hidden;
+}
+
+.project-four span,
+.project-four h3 {
+    color: #ffffff;
+}
+
+.project-four .project-preview {
+    background: #d4af37;
+    color: #071a13;
+    border-radius: 50%;
+    position: relative;
+    z-index: 2;
 }
 
 .project-four::after {
@@ -1053,11 +1067,6 @@ a {
     right: 25px;
     bottom: 5px;
     font-size: 110px;
-    color: rgba(255,255,255,0.10);
-}
-
-.project-four .project-preview {
-    background: #d4af37;
-    color: #071a13;
-    border-radius: 15px;
+    color: rgba(255,255,255,0.12);
+    pointer-events: none;
 }
