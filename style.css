@@ -1030,3 +1030,34 @@ a {
         right: 12px;
     }
 }
+
+
+/* QURAN AI PROJECT */
+
+.project-four {
+    background: linear-gradient(
+        135deg,
+        #071a13,
+        #124b35,
+        #08734c
+    );
+    color: #ffffff;
+    position: relative;
+    overflow: hidden;
+}
+
+.project-four::after {
+    content: "☪";
+    position: absolute;
+    right: 25px;
+    bottom: 5px;
+    font-size: 110px;
+    color: rgba(255,255,255,0.10);
+}
+
+.project-four .project-preview {
+    background: #d4af37;
+    color: #071a13;
+    border-radius: 15px;
+}
+
